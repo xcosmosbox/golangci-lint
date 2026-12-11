@@ -27,6 +27,9 @@ func New(settings *config.ModernizeSettings) *goanalysis.Linter {
 		}
 
 		for _, analyzer := range modernize.Suite {
+			if len(settings.Enable) > 0 && !slices.Contains(settings.Enable, analyzer.Name) {
+				continue
+			}
 			if slices.Contains(settings.Disable, analyzer.Name) {
 				continue
 			}

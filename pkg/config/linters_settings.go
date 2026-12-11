@@ -870,6 +870,7 @@ type MndSettings struct {
 }
 
 type ModernizeSettings struct {
+	Enable  []string `mapstructure:"enable"`
 	Disable []string `mapstructure:"disable"`
 }
 

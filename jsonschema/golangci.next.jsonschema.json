@@ -3171,8 +3171,15 @@
           "type": "object",
           "additionalProperties": false,
           "properties": {
+            "enable": {
+              "description": "Run only the listed analyzers when this list is non-empty. An empty list starts with all analyzers.",
+              "type": "array",
+              "items": {
+                "$ref": "#/definitions/modernize-analyzers"
+              }
+            },
             "disable": {
-              "description": "List of analyzers to disable.",
+              "description": "List of analyzers to disable, even if they appear in enable.",
               "type": "array",
               "items": {
                 "$ref": "#/definitions/modernize-analyzers"

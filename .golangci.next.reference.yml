@@ -2345,8 +2345,12 @@ linters:
         - '^http\.StatusText$'
 
     modernize:
-      # List of analyzers to disable.
-      # By default, all analyzers are enabled.
+      # Run only the listed analyzers when this list is non-empty.
+      # An empty list starts with all analyzers.
+      # Default: []
+      enable:
+        - any
+      # List of analyzers to disable, even if they appear in enable.
       disable:
         # Replace interface{} with any.
         - any

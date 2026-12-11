@@ -1,0 +1,10 @@
+version: "2"
+
+linters:
+  settings:
+    modernize:
+      enable:
+        - any
+        - minmax
+      disable:
+        - minmax
